@@ -123,6 +123,7 @@ ChatGPT
 ChatML
 ChatTTS
 chinese
+Chroma
 ChromaDB
 CHW
 Cifar
@@ -341,6 +342,7 @@ eXplainable
 explainer
 Explainer
 facto
+FAISS
 fastcomposer
 FastComposer
 FastDraft
@@ -584,6 +586,7 @@ laion
 LangChain
 langchain
 LangChain's
+LangGraph
 Laya
 laya
 Lasinger
@@ -815,6 +818,7 @@ ocr
 OCRBench
 OCRv
 odometry
+Ollama
 olmOCR
 Omni
 omni
